@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silver Blue Landscaping | Las Vegas Lawn Care & Landscaping</title>
+    
+    <!-- SEO & Meta Tags -->
+    <meta name="description" content="Professional landscaping, lawn maintenance, desert conversion, and drip irrigation for Las Vegas homeowners. Serving Summerlin, Henderson, Anthem, and surrounding areas. No contracts. Free quotes within 2 hours.">
+    <meta name="keywords" content="Las Vegas landscaping, lawn care Las Vegas, desert conversion Las Vegas, xeriscaping Henderson, drip irrigation Summerlin, lawn service near me, SNWA rebate landscaping">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Silver Blue Landscaping | Las Vegas">
+    <meta property="og:description" content="Premium landscaping and lawn care for Las Vegas homeowners. No contracts. Free quotes within 2 hours.">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="https://silverbluelandscaping.com">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS 3 CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2D6A2D',
+                        secondary: '#1A4F7A',
+                        accent: '#C0C8D0',
+                        bg: '#FFFFFF',
+                        text: '#1C1C1C',
+                        'text-muted': '#5A5A5A',
+                        surface: '#F4F8F4',
+                    },
+                    fontFamily: {
+                        display: ['"Playfair Display"', 'Georgia', 'serif'],
+                        body: ['"DM Sans"', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <style type="text/css">
+        @layer base {
+            body {
+                font-family: 'DM Sans', sans-serif;
+                color: #1C1C1C;
+                background-color: #FFFFFF;
+                -webkit-font-smoothing: antialiased;
+            }
+            h1, h2, h3, h4 {
+                font-family: 'Playfair Display', Georgia, serif;
+            }
+        }
+
+        .btn-primary {
+            background-color: #2D6A2D;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-size: 13px;
+        }
+        .btn-primary:hover {
+            opacity: 0.9;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        .btn-primary:active {
+            transform: scale(0.98);
+        }
+
+        .btn-secondary {
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(4px);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-size: 13px;
+        }
+        .btn-secondary:hover {
+            background-color: white;
+            color: #2D6A2D;
+        }
+
+        .section-padding {
+            padding: 6rem 1.5rem;
+        }
+        @media (min-width: 768px) {
+            .section-padding {
+                padding: 8rem 3rem;
+            }
+        }
+        @media (min-width: 1024px) {
+            .section-padding {
+                padding: 8rem 6rem;
+            }
+        }
+
+        .card {
+            background-color: white;
+            padding: 2.5rem;
+            border-radius: 8px;
+            border: 1px solid #eee;
+            transition: all 0.3s ease;
+        }
+        .card:hover {
+            border-color: #2D6A2D;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Custom Animations */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #2D6A2D 0%, #1A4F7A 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-gradient::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: radial-gradient(circle, rgba(255,255,255,0.05) 1px, transparent 1px);
+            background-size: 30px 30px;
+            opacity: 0.3;
+            pointer-events: none;
+        }
+
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .nav-shrink {
+            padding-top: 0.5rem;
+            padding-bottom: 0.5rem;
+            background-color: white;
+            border-bottom: 1px solid #eee;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+        }
+
+        .pricing-card-popular {
+            border: 2px solid #2D6A2D;
+            background-color: #F4F8F4;
+        }
+
+        .badge {
+            background: rgba(255,255,255,0.1);
+            padding: 8px 16px;
+            border-radius: 30px;
+            font-size: 13px;
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(255,255,255,0.2);
+            color: white;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 11px;
+            text-transform: uppercase;
+            font-weight: 700;
+            margin-bottom: 6px;
+            color: #5A5A5A;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 14px;
+            transition: border-color 0.2s;
+        }
+        .form-input:focus {
+            outline: none;
+            border-color: #2D6A2D;
+        }
+
+        .map-bg {
+            position: absolute;
+            right: -10%;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 60%;
+            opacity: 0.05;
+            pointer-events: none;
+        }
+
+        /* Desert Conversion card highlight */
+        .card-featured {
+            border: 2px solid #2D6A2D;
+            background: linear-gradient(135deg, #F4F8F4 0%, #FFFFFF 100%);
+            position: relative;
+        }
+        .card-featured:hover {
+            box-shadow: 0 20px 40px -8px rgba(45, 106, 45, 0.15);
+        }
+        @keyframes softGlow {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(45,106,45,0.0); }
+            50% { box-shadow: 0 0 20px 4px rgba(45,106,45,0.18); }
+        }
+        .card-featured {
+            animation: softGlow 3s ease-in-out 1s 3;
+        }
+
+        /* Callout banner */
+        .turf-banner {
+            background-color: #2D6A2D;
+            color: white;
+            text-align: center;
+            padding: 14px 24px;
+            font-size: 14px;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+        .turf-banner a {
+            color: white;
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+    </style>
+
+    <!-- LocalBusiness JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Silver Blue Landscaping",
+      "telephone": "(702) 555-0198",
+      "email": "hello@silverbluelandscaping.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Las Vegas",
+        "addressRegion": "NV",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        "Summerlin", "Henderson", "Anthem", "Green Valley",
+        "Rhodes Ranch", "Spring Valley", "North Las Vegas", "Southwest Las Vegas"
+      ],
+      "openingHours": "Mo-Fr 07:00-18:00",
+      "priceRange": "$$",
+      "description": "Professional landscaping, lawn maintenance, desert conversion, and drip irrigation for Las Vegas homeowners. No contracts. Free quotes within 2 hours.",
+      "url": "https://silverbluelandscaping.com"
+    }
+    </script>
+
+    <!-- FAQPage JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you require a long-term contract?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All services are month-to-month. Stay because you love the results — not because you're locked in."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How quickly can you start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most clients get same-week service. Fill out the quote form and we'll confirm your start date within 2 hours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you handle SNWA turf rebate conversions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — we manage the full desert conversion process from start to finish. We're familiar with SNWA rebate requirements and can help you qualify for up to $5 per square foot back."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are you licensed and insured?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. All technicians are Nevada-licensed with full liability coverage. Your property is protected on every visit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you serve my neighborhood?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We serve Summerlin, Henderson, Anthem, Green Valley, Rhodes Ranch, Spring Valley, North Las Vegas, and Southwest Las Vegas. Not sure if we cover your street? Fill out the quote form and we'll confirm within 2 hours."
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- SECTION: HEADER / NAV -->
+    <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-6 px-6 md:px-12 lg:px-24 flex items-center justify-between">
+        <a href="#" class="flex items-center gap-2 group">
+            <svg class="w-8 h-8 text-primary transition-transform group-hover:rotate-12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C10.9 14.36 12 14 14 12c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10"></path>
+            </svg>
+            <span class="text-xl font-display font-bold text-primary">Silver Blue Landscaping</span>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden lg:flex items-center gap-8">
+            <a href="#services" class="text-xs font-bold uppercase tracking-widest hover:text-primary transition-colors">Services</a>
+            <a href="#how-it-works" class="text-xs font-bold uppercase tracking-widest hover:text-primary transition-colors">How It Works</a>
+            <a href="#areas" class="text-xs font-bold uppercase tracking-widest hover:text-primary transition-colors">Service Areas</a>
+            <a href="#reviews" class="text-xs font-bold uppercase tracking-widest hover:text-primary transition-colors">Reviews</a>
+            <a href="#quote" class="btn-primary !py-2 !px-5 text-[11px] pulse-animation" id="nav-cta">Get a Free Quote</a>
+        </nav>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-toggle" class="lg:hidden text-primary p-2" aria-label="Toggle Menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+        </button>
+
+        <!-- Mobile Nav Menu -->
+        <div id="mobile-menu" class="fixed inset-0 bg-white z-50 flex flex-col items-center justify-center gap-8 transition-transform duration-500 translate-y-[-100%] lg:hidden">
+            <button id="mobile-menu-close" class="absolute top-6 right-6 text-primary p-2">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+            <a href="#services" class="text-2xl font-display font-bold hover:text-primary">Services</a>
+            <a href="#how-it-works" class="text-2xl font-display font-bold hover:text-primary">How It Works</a>
+            <a href="#areas" class="text-2xl font-display font-bold hover:text-primary">Service Areas</a>
+            <a href="#reviews" class="text-2xl font-display font-bold hover:text-primary">Reviews</a>
+            <a href="#quote" class="btn-primary mt-4">Get a Free Quote</a>
+        </div>
+    </header>
+
+    <!-- SECTION: HERO -->
+    <section class="hero-gradient min-h-screen flex flex-col items-center justify-center text-center text-white pt-20 px-6">
+        <div class="max-w-4xl fade-in-up" id="hero-content">
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-bold mb-6 leading-tight">Your Yard. Elevated.</h1>
+            <p class="text-xl md:text-2xl mb-10 opacity-90 max-w-2xl mx-auto">Professional landscaping, lawn care, and desert conversion services for Las Vegas homeowners — no contracts required.</p>
+            
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+                <a href="#quote" class="btn-primary w-full sm:w-auto">Get My Free Quote</a>
+                <a href="#services" class="btn-secondary w-full sm:w-auto">View Our Services</a>
+            </div>
+
+            <!-- Trust Bar -->
+            <div class="flex flex-wrap items-center justify-center gap-4 border-t border-white/10 pt-12">
+                <div class="badge">✓ Licensed & Insured</div>
+                <div class="badge">✓ No Long-Term Contracts</div>
+                <div class="badge">✓ Same-Week Start Available</div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <a href="#services" class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-50 hover:opacity-100 transition-opacity">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7-7-7"></path>
+            </svg>
+        </a>
+    </section>
+
+    <!-- SECTION: MARKET CALLOUT BANNER -->
+    <div class="turf-banner">
+        ⚠️ <strong>Las Vegas turf removal deadline: January 1, 2027.</strong> HOA properties must convert nonfunctional grass — and SNWA is paying up to $5/sq ft in rebates. We handle the full conversion. <a href="#desert-conversion">Learn More →</a>
+    </div>
+
+    <!-- SECTION: SERVICES -->
+    <section id="services" class="section-padding bg-surface">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 text-primary">Everything Your Yard Needs</h2>
+                <p class="text-text-muted text-lg max-w-2xl mx-auto">From weekly maintenance to full landscape installs — we handle it all.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1: Lawn Maintenance -->
+                <div class="card fade-in-up">
+                    <div class="text-4xl mb-6">🌿</div>
+                    <h3 class="text-2xl font-bold mb-4">Lawn Maintenance</h3>
+                    <p class="text-text-muted mb-6">Weekly mowing, edging, blowing, and trimming. Keeps your lawn looking sharp year-round.</p>
+                    <a href="#quote" class="text-primary font-bold inline-flex items-center gap-2 group">
+                        Get a Quote <span class="transition-transform group-hover:translate-x-1">→</span>
+                    </a>
+                </div>
+                <!-- Service 2: Desert Conversion — FEATURED -->
+                <div id="desert-conversion" class="card card-featured fade-in-up">
+                    <div class="absolute -top-4 left-6 bg-secondary text-white text-xs font-bold uppercase tracking-widest px-4 py-1 rounded-full">Most Requested</div>
+                    <div class="text-4xl mb-6 mt-4">🏜️</div>
+                    <h3 class="text-2xl font-bold mb-4">Desert Conversion & Xeriscaping</h3>
+                    <p class="text-text-muted mb-3">Convert grass to a low-maintenance, water-smart desert landscape. Drought-tolerant plants, decomposed granite, and natural rock — built to last in Las Vegas.</p>
+                    <p class="text-sm font-semibold text-primary mb-6">SNWA rebate eligible — up to $5/sq ft back.</p>
+                    <a href="#quote" class="text-primary font-bold inline-flex items-center gap-2 group">
+                        Get a Quote <span class="transition-transform group-hover:translate-x-1">→</span>
+                    </a>
+                </div>
+                <!-- Service 3: Drip Irrigation -->
+                <div class="card fade-in-up">
+                    <div class="text-4xl mb-6">💧</div>
+                    <h3 class="text-2xl font-bold mb-4">Drip Irrigation</h3>
+                    <p class="text-text-muted mb-6">Custom drip system design, installation, and controller setup. Cut water waste and keep every plant properly fed.</p>
+                    <a href="#quote" class="text-primary font-bold inline-flex items-center gap-2 group">
+                        Get a Quote <span class="transition-transform group-hover:translate-x-1">→</span>
+                    </a>
+                </div>
+                <!-- Service 4: Sod Installation -->
+                <div class="card fade-in-up">
+                    <div class="text-4xl mb-6">🌱</div>
+                    <h3 class="text-2xl font-bold mb-4">Sod Installation</h3>
+                    <p class="text-text-muted mb-6">Full prep, grade, and sod installation with starter fertilizer. Transform bare or dead grass into a lush, green lawn.</p>
+                    <a href="#quote" class="text-primary font-bold inline-flex items-center gap-2 group">
+                        Get a Quote <span class="transition-transform group-hover:translate-x-1">→</span>
+                    </a>
+                </div>
+                <!-- Service 5: Seasonal Cleanup -->
+                <div class="card fade-in-up">
+                    <div class="text-4xl mb-6">🍂</div>
+                    <h3 class="text-2xl font-bold mb-4">Seasonal Cleanup</h3>
+                    <p class="text-text-muted mb-6">Deep cleanup, debris removal, edge reset, and haul-away. Perfect for seasonal resets or post-storm recovery.</p>
+                    <a href="#quote" class="text-primary font-bold inline-flex items-center gap-2 group">
+                        Get a Quote <span class="transition-transform group-hover:translate-x-1">→</span>
+                    </a>
+                </div>
+                <!-- Service 6: Fertilization & Weed Control -->
+                <div class="card fade-in-up">
+                    <div class="text-4xl mb-6">🌾</div>
+                    <h3 class="text-2xl font-bold mb-4">Fertilization & Weed Control</h3>
+                    <p class="text-text-muted mb-6">Seasonal fertilization and pre-emergent weed treatment on a scheduled cycle. Keep your turf thick and weed-free.</p>
+                    <a href="#quote" class="text-primary font-bold inline-flex items-center gap-2 group">
+                        Get a Quote <span class="transition-transform group-hover:translate-x-1">→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: HOW IT WORKS -->
+    <section id="how-it-works" class="section-padding overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20 fade-in-up">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 text-primary">Simple from Start to Finish</h2>
+                <p class="text-text-muted text-lg">We've streamlined our process so you can focus on enjoying your yard.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 relative">
+                <!-- Step 1 -->
+                <div class="relative group fade-in-up">
+                    <span class="absolute -top-10 -left-4 text-9xl font-display font-black text-surface select-none transition-colors group-hover:text-accent/20">01</span>
+                    <div class="relative z-10">
+                        <h3 class="text-2xl font-bold mb-4">Get a Free Quote</h3>
+                        <p class="text-text-muted">Fill out our quick form. We'll respond within 2 hours with a tailored price for your yard.</p>
+                    </div>
+                </div>
+                <!-- Step 2 -->
+                <div class="relative group fade-in-up" style="transition-delay: 100ms;">
+                    <span class="absolute -top-10 -left-4 text-9xl font-display font-black text-surface select-none transition-colors group-hover:text-accent/20">02</span>
+                    <div class="relative z-10">
+                        <h3 class="text-2xl font-bold mb-4">We Schedule Your Service</h3>
+                        <p class="text-text-muted">Pick a start date that works for you. No lengthy onboarding, no contracts to sign.</p>
+                    </div>
+                </div>
+                <!-- Step 3 -->
+                <div class="relative group fade-in-up" style="transition-delay: 200ms;">
+                    <span class="absolute -top-10 -left-4 text-9xl font-display font-black text-surface select-none transition-colors group-hover:text-accent/20">03</span>
+                    <div class="relative z-10">
+                        <h3 class="text-2xl font-bold mb-4">Sit Back and Enjoy</h3>
+                        <p class="text-text-muted">Our licensed professionals handle everything. You get a beautiful yard — every time.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: WHY CHOOSE US -->
+    <section class="section-padding bg-primary text-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Why Las Vegas Homeowners Choose Silver Blue</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="flex gap-6 fade-in-up">
+                    <div class="flex-shrink-0 w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center text-accent">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.040L3 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622l-.382-3.076z"></path></svg>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Licensed & Fully Insured</h3>
+                        <p class="opacity-80">Every technician is licensed in Nevada and carries full liability coverage. Your property is protected.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6 fade-in-up">
+                    <div class="flex-shrink-0 w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center text-accent">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">No Long-Term Contracts</h3>
+                        <p class="opacity-80">Month-to-month service on your terms. Stay because you love the results — not because you're locked in.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6 fade-in-up">
+                    <div class="flex-shrink-0 w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center text-accent">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Fast, Reliable Scheduling</h3>
+                        <p class="opacity-80">Same-week availability in most neighborhoods. We show up on time, every time.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6 fade-in-up">
+                    <div class="flex-shrink-0 w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center text-accent">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Local Las Vegas Experts</h3>
+                        <p class="opacity-80">We know the desert climate, HOA standards, and what Las Vegas lawns need to thrive year-round.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: SERVICE AREAS -->
+    <section id="areas" class="section-padding relative overflow-hidden">
+        <!-- Abstract Map Background -->
+        <svg class="map-bg" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+            <path d="M150 50 L350 50 L450 150 L450 350 L350 450 L150 450 L50 350 L50 150 Z" fill="none" stroke="currentColor" stroke-width="2" />
+            <path d="M100 100 L400 400 M100 400 L400 100" stroke="currentColor" stroke-width="1" stroke-dasharray="5,5" />
+            <circle cx="250" cy="250" r="100" fill="none" stroke="currentColor" stroke-width="1" />
+        </svg>
+
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="text-center mb-12 fade-in-up">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 text-primary">Proudly Serving Las Vegas & Surrounding Areas</h2>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-4 mb-12 fade-in-up">
+                <span class="px-6 py-2 bg-surface rounded-full text-sm font-medium border border-gray-100">Summerlin</span>
+                <span class="px-6 py-2 bg-surface rounded-full text-sm font-medium border border-gray-100">Henderson</span>
+                <span class="px-6 py-2 bg-surface rounded-full text-sm font-medium border border-gray-100">Anthem</span>
+                <span class="px-6 py-2 bg-surface rounded-full text-sm font-medium border border-gray-100">Green Valley</span>
+                <span class="px-6 py-2 bg-surface rounded-full text-sm font-medium border border-gray-100">Rhodes Ranch</span>
+                <span class="px-6 py-2 bg-surface rounded-full text-sm font-medium border border-gray-100">Spring Valley</span>
+                <span class="px-6 py-2 bg-surface rounded-full text-sm font-medium border border-gray-100">North Las Vegas</span>
+                <span class="px-6 py-2 bg-surface rounded-full text-sm font-medium border border-gray-100">Southwest Las Vegas</span>
+            </div>
+
+            <div class="text-center fade-in-up">
+                <p class="text-text-muted max-w-xl mx-auto">Not sure if we cover your neighborhood? Fill out the quote form and we'll let you know within 2 hours.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: TESTIMONIALS -->
+    <section id="reviews" class="section-padding bg-surface">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 text-primary">What Our Clients Say</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="card fade-in-up">
+                    <div class="flex text-yellow-400 mb-4">★★★★★</div>
+                    <p class="text-text-muted mb-8 italic">"Silver Blue completely transformed my backyard. The crew showed up on time, finished ahead of schedule, and my yard looks better than it ever has. I've already referred three neighbors."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary font-bold">MT</div>
+                        <div>
+                            <h4 class="font-bold">Maria T.</h4>
+                            <p class="text-xs text-text-muted uppercase tracking-wider">Summerlin</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 2 -->
+                <div class="card fade-in-up" style="transition-delay: 100ms;">
+                    <div class="flex text-yellow-400 mb-4">★★★★★</div>
+                    <p class="text-text-muted mb-8 italic">"I've used three different lawn services in Henderson and none of them came close. These guys are reliable, professional, and the pricing is completely fair. No surprises on the bill."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary font-bold">JR</div>
+                        <div>
+                            <h4 class="font-bold">James R.</h4>
+                            <p class="text-xs text-text-muted uppercase tracking-wider">Henderson</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 3 -->
+                <div class="card fade-in-up" style="transition-delay: 200ms;">
+                    <div class="flex text-yellow-400 mb-4">★★★★★</div>
+                    <p class="text-text-muted mb-8 italic">"Our HOA sent us a violation notice about nonfunctional turf. Silver Blue handled the full desert conversion — pulled the grass, laid decomposed granite, planted natives — and helped us qualify for the SNWA rebate. No more notices."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary font-bold">SM</div>
+                        <div>
+                            <h4 class="font-bold">Sofia M.</h4>
+                            <p class="text-xs text-text-muted uppercase tracking-wider">Anthem</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: QUOTE FORM -->
+    <section id="quote" class="section-padding">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12 fade-in-up">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 text-primary">Get Your Free Quote</h2>
+                <p class="text-text-muted text-lg">We respond within 2 hours — usually faster. No commitment required.</p>
+            </div>
+
+            <div class="bg-surface p-8 md:p-12 rounded-lg shadow-sm border border-gray-200 fade-in-up">
+                <form id="quote-form" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="flex flex-col gap-2">
+                        <label for="name" class="form-label">Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Julian Chavez" class="form-input">
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="julian@example.com" class="form-input">
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <label for="phone" class="form-label">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="(702) 555-0100" class="form-input">
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <label for="address" class="form-label">Service Address</label>
+                        <input type="text" id="address" name="address" required placeholder="Summerlin, NV" class="form-input">
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <label for="service" class="form-label">Service Needed</label>
+                        <select id="service" name="service" required class="form-input bg-white">
+                            <option value="" disabled selected>Select a service</option>
+                            <option value="Lawn Maintenance">Lawn Maintenance</option>
+                            <option value="Desert Conversion">Desert Conversion / Xeriscaping</option>
+                            <option value="Drip Irrigation">Drip Irrigation</option>
+                            <option value="Sod Installation">Sod Installation</option>
+                            <option value="Seasonal Cleanup">Seasonal Cleanup</option>
+                            <option value="Fertilization">Fertilization & Weed Control</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <label for="size" class="form-label">Yard Size</label>
+                        <select id="size" name="size" required class="form-input bg-white">
+                            <option value="" disabled selected>Select yard size</option>
+                            <option value="Small">Small (under 1,500 sq ft)</option>
+                            <option value="Medium">Medium (1,500–3,000 sq ft)</option>
+                            <option value="Large">Large (3,000+ sq ft)</option>
+                            <option value="Not Sure">Not Sure</option>
+                        </select>
+                    </div>
+                    <div class="flex flex-col gap-2 md:col-span-2">
+                        <label for="message" class="form-label">Message / Additional Details (Optional)</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tell us about your yard..." class="form-input resize-none"></textarea>
+                    </div>
+                    <div class="md:col-span-2 mt-4">
+                        <button type="submit" id="submit-btn" class="btn-primary w-full group !py-4 !text-base">
+                            <span id="btn-text">Send My Request →</span>
+                            <svg id="btn-spinner" class="hidden animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                            </svg>
+                        </button>
+                        <p class="text-center text-xs text-text-muted mt-4">🔒 Your information is never sold or shared.</p>
+                    </div>
+                </form>
+
+                <!-- Success Message -->
+                <div id="success-message" class="hidden text-center py-12">
+                    <div class="w-20 h-20 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                    </div>
+                    <h3 class="text-3xl font-bold text-primary mb-4">Request Received!</h3>
+                    <p class="text-text-muted text-lg">Thanks, <span id="user-first-name"></span>! We got your request and will reach out within 2 hours.</p>
+                    <button id="reset-form" class="text-primary font-bold hover:underline mt-8">Send another request</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: FOOTER -->
+    <footer class="bg-white border-t-4 border-primary pt-20 pb-10 px-6 md:px-12 lg:px-24">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+                <!-- Column 1 -->
+                <div>
+                    <a href="#" class="flex items-center gap-2 mb-6">
+                        <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                            <path d="M2 21c0-3 1.85-5.36 5.08-6C10.9 14.36 12 14 14 12c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10"></path>
+                        </svg>
+                        <span class="text-xl font-display font-bold text-primary">Silver Blue Landscaping</span>
+                    </a>
+                    <p class="text-text-muted mb-6">Las Vegas's Most Trusted Landscaping. A Silver Blue Landscaping service under JD Chavez Holdings LLC. Licensed & insured. Serving Las Vegas, NV.</p>
+                </div>
+
+                <!-- Column 2 -->
+                <div>
+                    <h4 class="font-bold text-primary mb-6 uppercase tracking-widest text-sm">Quick Links</h4>
+                    <ul class="space-y-4">
+                        <li><a href="#services" class="text-text-muted hover:text-primary transition-colors">Services</a></li>
+                        <li><a href="#how-it-works" class="text-text-muted hover:text-primary transition-colors">How It Works</a></li>
+                        <li><a href="#areas" class="text-text-muted hover:text-primary transition-colors">Service Areas</a></li>
+                        <li><a href="#reviews" class="text-text-muted hover:text-primary transition-colors">Reviews</a></li>
+                        <li><a href="#quote" class="text-text-muted hover:text-primary transition-colors">Get a Quote</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div>
+                    <h4 class="font-bold text-primary mb-6 uppercase tracking-widest text-sm">Contact Us</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3 text-text-muted">
+                            <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            (702) 555-0198
+                        </li>
+                        <li class="flex items-center gap-3 text-text-muted">
+                            <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            hello@silverbluelandscaping.com
+                        </li>
+                        <li class="flex items-center gap-3 text-text-muted">
+                            <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            Serving Las Vegas, NV & Surrounding Areas
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-100 pt-10 text-center text-xs text-text-muted">
+                <p>© 2025 Silver Blue Landscaping | JD Chavez Holdings LLC | Las Vegas, NV | All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-primary text-white p-4 rounded-full shadow-lg opacity-0 translate-y-10 transition-all duration-300 z-40 hover:scale-110 active:scale-95">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7 7 7M12 3v18"></path>
+        </svg>
+    </button>
+
+    <script>
+        // --- Navigation Logic ---
+        const header = document.getElementById('main-header');
+        const navCta = document.getElementById('nav-cta');
+        const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+        const mobileMenuClose = document.getElementById('mobile-menu-close');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const backToTop = document.getElementById('back-to-top');
+
+        window.addEventListener('scroll', () => {
+            // Header shrink
+            if (window.scrollY > 50) {
+                header.classList.add('nav-shrink');
+            } else {
+                header.classList.remove('nav-shrink');
+            }
+
+            // Back to top visibility
+            if (window.scrollY > 400) {
+                backToTop.classList.remove('opacity-0', 'translate-y-10');
+                backToTop.classList.add('opacity-100', 'translate-y-0');
+            } else {
+                backToTop.classList.add('opacity-0', 'translate-y-10');
+                backToTop.classList.remove('opacity-100', 'translate-y-0');
+            }
+        });
+
+        // Mobile Menu
+        mobileMenuToggle.addEventListener('click', () => {
+            mobileMenu.classList.remove('translate-y-[-100%]');
+        });
+        mobileMenuClose.addEventListener('click', () => {
+            mobileMenu.classList.add('translate-y-[-100%]');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('translate-y-[-100%]');
+            });
+        });
+
+        // Back to top click
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // --- Scroll Animations ---
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in-up').forEach(el => {
+            observer.observe(el);
+        });
+
+        // --- Form Logic ---
+        const quoteForm = document.getElementById('quote-form');
+        const successMessage = document.getElementById('success-message');
+        const submitBtn = document.getElementById('submit-btn');
+        const btnText = document.getElementById('btn-text');
+        const btnSpinner = document.getElementById('btn-spinner');
+        const userFirstName = document.getElementById('user-first-name');
+        const resetForm = document.getElementById('reset-form');
+
+        quoteForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Basic Validation
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            
+            if (!name || !email || !phone) return;
+
+            // Simulate loading
+            submitBtn.disabled = true;
+            btnText.classList.add('hidden');
+            btnSpinner.classList.remove('hidden');
+
+            setTimeout(() => {
+                // Success State
+                quoteForm.classList.add('hidden');
+                successMessage.classList.remove('hidden');
+                userFirstName.textContent = name.split(' ')[0];
+                
+                // Reset button state for later
+                submitBtn.disabled = false;
+                btnText.classList.remove('hidden');
+                btnSpinner.classList.add('hidden');
+            }, 1500);
+        });
+
+        resetForm.addEventListener('click', () => {
+            quoteForm.reset();
+            quoteForm.classList.remove('hidden');
+            successMessage.classList.add('hidden');
+        });
+
+        // Stop pulse animation after 3 seconds
+        setTimeout(() => {
+            navCta.classList.remove('pulse-animation');
+        }, 3000);
+
+        // Active Nav State
+        const sections = document.querySelectorAll('section[id]');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            document.querySelectorAll('nav a').forEach(a => {
+                a.classList.remove('text-primary');
+                if (a.getAttribute('href') === `#${current}`) {
+                    a.classList.add('text-primary');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
