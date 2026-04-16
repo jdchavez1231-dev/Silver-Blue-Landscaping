@@ -119,7 +119,7 @@
             padding: 2.5rem;
             border-radius: 8px;
             border: 1px solid #eee;
-            transition: all 0.3s ease;
+            transition: box-shadow 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
         }
         .card:hover {
             border-color: #2D6A2D;
@@ -207,6 +207,7 @@
         .form-input:focus {
             outline: none;
             border-color: #2D6A2D;
+            box-shadow: 0 0 0 3px rgba(45, 106, 45, 0.15);
         }
 
         .map-bg {
@@ -234,6 +235,30 @@
         }
         .card-featured {
             animation: softGlow 3s ease-in-out 1s 3;
+        }
+
+        /* Touch interaction */
+        button, a, [role="button"] {
+            touch-action: manipulation;
+        }
+
+        /* Reduced motion */
+        @media (prefers-reduced-motion: reduce) {
+            .fade-in-up {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+            .pulse-animation {
+                animation: none;
+            }
+            .card-featured {
+                animation: none;
+            }
+            * {
+                transition-duration: 0.01ms !important;
+                animation-duration: 0.01ms !important;
+            }
         }
 
         /* Callout banner */
@@ -359,7 +384,7 @@
 
         <!-- Mobile Nav Menu -->
         <div id="mobile-menu" class="fixed inset-0 bg-white z-50 flex flex-col items-center justify-center gap-8 transition-transform duration-500 translate-y-[-100%] lg:hidden">
-            <button id="mobile-menu-close" class="absolute top-6 right-6 text-primary p-2">
+            <button id="mobile-menu-close" class="absolute top-6 right-6 text-primary p-2" aria-label="Close menu">
                 <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
                 </svg>
@@ -392,7 +417,7 @@
         </div>
 
         <!-- Scroll Indicator -->
-        <a href="#services" class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-50 hover:opacity-100 transition-opacity">
+        <a href="#services" class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-50 hover:opacity-100 transition-opacity" aria-label="Scroll to services">
             <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7-7-7"></path>
             </svg>
@@ -649,19 +674,19 @@
                 <form id="quote-form" class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div class="flex flex-col gap-2">
                         <label for="name" class="form-label">Full Name</label>
-                        <input type="text" id="name" name="name" required placeholder="Julian Chavez" class="form-input">
+                        <input type="text" id="name" name="name" required autocomplete="name" placeholder="Julian Chavez" class="form-input">
                     </div>
                     <div class="flex flex-col gap-2">
                         <label for="email" class="form-label">Email Address</label>
-                        <input type="email" id="email" name="email" required placeholder="julian@example.com" class="form-input">
+                        <input type="email" id="email" name="email" required autocomplete="email" placeholder="julian@example.com" class="form-input">
                     </div>
                     <div class="flex flex-col gap-2">
                         <label for="phone" class="form-label">Phone Number</label>
-                        <input type="tel" id="phone" name="phone" required placeholder="(702) 555-0100" class="form-input">
+                        <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="(702) 555-0100" class="form-input">
                     </div>
                     <div class="flex flex-col gap-2">
                         <label for="address" class="form-label">Service Address</label>
-                        <input type="text" id="address" name="address" required placeholder="Summerlin, NV" class="form-input">
+                        <input type="text" id="address" name="address" required autocomplete="street-address" placeholder="Summerlin, NV" class="form-input">
                     </div>
                     <div class="flex flex-col gap-2">
                         <label for="service" class="form-label">Service Needed</label>
@@ -703,7 +728,7 @@
                 </form>
 
                 <!-- Success Message -->
-                <div id="success-message" class="hidden text-center py-12">
+                <div id="success-message" class="hidden text-center py-12" aria-live="polite">
                     <div class="w-20 h-20 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-6">
                         <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                     </div>
@@ -770,7 +795,7 @@
     </footer>
 
     <!-- Back to Top Button -->
-    <button id="back-to-top" class="fixed bottom-8 right-8 bg-primary text-white p-4 rounded-full shadow-lg opacity-0 translate-y-10 transition-all duration-300 z-40 hover:scale-110 active:scale-95">
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-primary text-white p-4 rounded-full shadow-lg opacity-0 translate-y-10 transition-all duration-300 z-40 hover:scale-110 active:scale-95" aria-label="Back to top">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7 7 7M12 3v18"></path>
         </svg>
